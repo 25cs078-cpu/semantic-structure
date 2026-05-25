@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+    <!-- SEO Meta Tags -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description" content="Contact page for professional portfolio website. Reach out for collaborations, internships, and web development opportunities.">
+    <meta name="keywords" content="contact portfolio, web developer contact, frontend developer">
+    <meta name="author" content="Your Name">
+
+    <!-- Open Graph -->
+    <meta property="og:title" content="Contact | Professional Portfolio">
+    <meta property="og:description" content="Get in touch for collaborations, internships, and project opportunities.">
+    <meta property="og:type" content="website">
+
+    <title>Contact | Professional Portfolio</title>
+
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+    <!-- Skip Link -->
+    <a href="#main-content" class="skip-link">
+        Skip to Main Content
+    </a>
+
+    <!-- Header -->
+    <header class="main-header" role="banner">
+
+        <div class="container">
+
+            <h1 class="logo">Your Portfolio</h1>
+
+            <nav aria-label="Primary Navigation">
+
+                <ul class="nav-links">
+
+                    <li>
+                        <a href="index.html">Home</a>
+                    </li>
+
+                    <li>
+                        <a href="about.html">About</a>
+                    </li>
+
+                    <li>
+                        <a href="projects.html">Projects</a>
+                    </li>
+
+                    <li>
+                        <a href="contact.html" aria-current="page">
+                            Contact
+                        </a>
+                    </li>
+
+                </ul>
+
+            </nav>
+
+        </div>
+
+    </header>
+
+    <!-- Main Content -->
+    <main id="main-content">
+
+        <!-- Banner -->
+        <section class="page-banner" aria-labelledby="contact-heading">
+
+            <div class="container">
+
+                <h2 id="contact-heading">
+                    Contact Me
+                </h2>
+
+                <p class="banner-text">
+                    Feel free to connect for internships,
+                    collaborations, or professional opportunities.
+                </p>
+
+            </div>
+
+        </section>
+
+        <!-- Contact Section -->
+        <section class="contact-section" aria-labelledby="form-heading">
+
+            <div class="container contact-layout">
+
+                <!-- Contact Information -->
+                <aside class="contact-info"
+                       aria-label="Contact Information">
+
+                    <h2>
+                        Get In Touch
+                    </h2>
+
+                    <p>
+                        I am open to internships, project collaborations,
+                        and frontend development opportunities.
+                    </p>
+
+                    <ul class="contact-list">
+
+                        <li>
+                            <strong>Email:</strong>
+                            yourname@email.com
+                        </li>
+
+                        <li>
+                            <strong>Phone:</strong>
+                            +91 XXXXX XXXXX
+                        </li>
+
+                        <li>
+                            <strong>Location:</strong>
+                            Tamil Nadu, India
+                        </li>
+
+                    </ul>
+
+                </aside>
+
+                <!-- Accessible Contact Form -->
+                <article class="contact-form-wrapper">
+
+                    <h2 id="form-heading">
+                        Send a Message
+                    </h2>
+
+                    <form action="#"
+                          method="post"
+                          class="contact-form"
+                          aria-label="Contact Form">
+
+                        <!-- Name -->
+                        <div class="form-group">
+
+                            <label for="name">
+                                Full Name
+                            </label>
+
+                            <input
+                                type="text"
+                                id="name"
+                                name="name"
+                                required
+                                autocomplete="name"
+                                aria-required="true"
+                                placeholder="Enter your full name"
+                            >
+
+                        </div>
+
+                        <!-- Email -->
+                        <div class="form-group">
+
+                            <label for="email">
+                                Email Address
+                            </label>
+
+                            <input
+                                type="email"
+                                id="email"
+                                name="email"
+                                required
+                                autocomplete="email"
+                                aria-required="true"
+                                placeholder="Enter your email"
+                            >
+
+                        </div>
+
+                        <!-- Subject -->
+                        <div class="form-group">
+
+                            <label for="subject">
+                                Subject
+                            </label>
+
+                            <input
+                                type="text"
+                                id="subject"
+                                name="subject"
+                                required
+                                aria-required="true"
+                                placeholder="Enter subject"
+                            >
+
+                        </div>
+
+                        <!-- Message -->
+                        <div class="form-group">
+
+                            <label for="message">
+                                Message
+                            </label>
+
+                            <textarea
+                                id="message"
+                                name="message"
+                                rows="6"
+                                required
+                                aria-required="true"
+                                placeholder="Write your message here"
+                            ></textarea>
+
+                        </div>
+
+                        <!-- Submit Button -->
+                        <button type="submit"
+                                class="btn-primary">
+
+                            Send Message
+
+                        </button>
+
+                    </form>
+
+                </article>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="main-footer">
+
+        <div class="container">
+
+            <p>
+                © 2026 Your Portfolio. All Rights Reserved.
+            </p>
+
+        </div>
+
+    </footer>
+
+</body>
+</html>
